@@ -30,17 +30,11 @@
 <main class="wrap">
   <header class="brand"><h1>Skin<span>Sessed</span></h1><p>Secure website checkout</p></header>
   <section class="panel">
-    <h2>Preparing your secure checkout…</h2>
-    <p class="muted">Choose a scent for each scented item before Stripe securely collects payment and shipping details.</p>
+    <h2>Review your shopping cart</h2>
+    <p class="muted">All items are checked out together. Review the products and fragrance selections in your cart.</p>
   </section>
   <a class="home" href="shop.html">Return to SkinSessed Shop</a>
 </main>
-<script>
-(function(){
-  const hasLipSeal=(new URLSearchParams(window.location.search).get('products')||'').split(',').some(item=>item.split(':')[0].trim()==='SS-LIPSEAL-6');
-  const target = (hasLipSeal?'https://skinsessed-public-checkout.netlify.app/checkout':'https://skinsessed-checkout.netlify.app/checkout') + window.location.search;
-  window.location.replace(target);
-})();
-</script>
+<script src="cart.js?v=20261213-cart-hotfix" defer></script>
 </body>
 </html>
